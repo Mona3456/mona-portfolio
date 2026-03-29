@@ -1126,6 +1126,14 @@ function Contact() {
                 />
               </div>
 
+
+              git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Mona3456/mona-portfolio.git
+git push -u origin main
+
               {/* Send button */}
               <button
                 onClick={handleSend}
